@@ -103,3 +103,6 @@ Setup ssh or VNC would be not hard without scripts like remocolab.
 service ssh restart
 ```
 
+### How to change VNC desktop size?
+
+Open TurboVNC Viewer Options, click Connection tab and set Remote desktop size.

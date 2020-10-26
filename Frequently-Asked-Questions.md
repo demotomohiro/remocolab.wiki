@@ -28,7 +28,7 @@ scoop install openssh
 ### How to become root?
 
 You can login as root using public key authentication:
-https://github.com/demotomohiro/remocolab#how-to-setup-public-key-authentication
+https://github.com/demotomohiro/remocolab#how-to-setup-public-key-authentication-for-root-login
 Or use `su` or `sudo` command.
 
 ### I got error while running `remocolab.setupVNC()` or `remocolab.setupSSHD()`
@@ -42,9 +42,9 @@ In that case, terminate another instance from `Manage sessions` screen.
 
 You need to run the ssh command displayed by remocolab and login to the server to make local port forwarding.
 
-### Can I use other than ngrok?
+### Can I use other than ngrok or Argo Tunnel?
 
-remocolab can use only ngrok without modifying code.
+remocolab can use only ngrok and Argo Tunnel without modifying code.
 I wrote a code that setup SSH server and uses serveo.
 https://github.com/demotomohiro/Google-Colaboratory-SSH-samples/blob/master/src/ssh_serveo.ipynb
 

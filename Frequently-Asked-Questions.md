@@ -47,6 +47,19 @@ In that case, terminate another instance from `Manage sessions` screen.
 
 You need to run the ssh command displayed by remocolab and login to the server to make local port forwarding.
 
+### I connected to the VNC server and see the desktop screen but it doesn't respond mouse and keyboard.
+
+`remocolab.setupVNC()` show 2 VNC passwords and second one is view only password.
+
+For example:
+```
+VNC password: xxxxxxxx
+VNC view only password: yyyyyyyy
+```
+
+You can control the destkop if you login to VNC with first VNC password.
+If you use second password to login, you can see the destkop but cannot control the desktop.
+
 ### Can I use other than ngrok or Argo Tunnel?
 
 remocolab can use only ngrok and Argo Tunnel without modifying code.

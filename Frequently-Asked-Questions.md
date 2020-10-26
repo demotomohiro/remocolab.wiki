@@ -25,6 +25,11 @@ https://unix.stackexchange.com/questions/3026/what-options-serveraliveinterval-a
 scoop install openssh
 ```
 
+### I pasted displayed password to login to the SSH server but failed
+
+By using public key authentication, you can login to ssh server without copy&pasting a password:
+https://github.com/demotomohiro/remocolab#how-to-use
+
 ### How to become root?
 
 You can login as root using public key authentication:

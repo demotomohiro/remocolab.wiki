@@ -2,6 +2,9 @@
 
 ### I don't like to copy & pasting ngrok token everytime I use remocolab.
 
+You don't need to do that if you use Argo Tunnel instead of ngrok.
+Read [README.md](https://github.com/demotomohiro/remocolab/blob/master/README.md) for more details.
+
 ngrok token must be kept secret.
 If you can specify ngrok token to remocolab.setupSSHD() or remocolab.setupVNC(), you can save ngrok token to a notebook.
 Then, you might forget that your notebook contains it and share the notebook.

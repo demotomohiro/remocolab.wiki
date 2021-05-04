@@ -1,5 +1,23 @@
 # FAQ:
 
+### Google colab disconnected before or right after remocolab.setupVNC done
+
+I don't know why, but sometimes colab disconnects after running a cell about 5 minutes.
+Please try following Python code on new cell on google colab without running remocolab.
+It prints elapsed time every 10 seconds.
+
+```python3
+import time
+
+begin = time.time()
+for i in range(30 * 6):
+  time.sleep(10)
+  print(time.time() - begin)
+```
+
+If you get disconnected within 10 minutes, it is the problem of google colab, not remocolab.
+If colab didn't disconnected when running above code but disconnected when running remocolab, please report the issue.
+
 ### I don't like to copy & pasting ngrok token everytime I use remocolab.
 
 You don't need to do that if you use Argo Tunnel instead of ngrok.
